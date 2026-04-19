@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cci3ioe5n6ucc"]
+
+[ext_resource type="Texture2D" uid="uid://cn2da4dgar50i" path="res://resources/kenney-prototype-textures/light/texture_06.png" id="1_yh6ai"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_32nj2"]
+albedo_color = Color(0.46618086, 0.4661808, 0.4661808, 1)
+albedo_texture = ExtResource("1_yh6ai")
+albedo_texture_force_srgb = true
+metallic = 0.4
+metallic_specular = 0.38
+uv1_scale = Vector3(4.505, 5.253, 5.292)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 0.28717482
+
+[sub_resource type="BoxMesh" id="BoxMesh_70brb"]
+material = SubResource("StandardMaterial3D_32nj2")
+uv2_padding = 1.8
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_32nj2"]
+
+[node name="Floor" type="MeshInstance3D" unique_id=397048013]
+transform = Transform3D(66.31283, 0, 0, 0, 0.3, 0, 0, 0, 101.47874, 0, 0, 0)
+mesh = SubResource("BoxMesh_70brb")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=77925319]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1383026988]
+shape = SubResource("BoxShape3D_32nj2")

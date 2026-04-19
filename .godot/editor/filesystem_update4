@@ -1,0 +1,3 @@
+res://Levels/Level_01.tscn
+res://controllers/player_controller.tscn
+res://controllers/scripts/player_controller.gd

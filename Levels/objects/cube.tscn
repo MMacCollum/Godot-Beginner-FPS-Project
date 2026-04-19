@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d0bo0lstwmqxx"]
+
+[ext_resource type="Texture2D" uid="uid://bkomklugdww1e" path="res://resources/kenney-prototype-textures/red/texture_08.png" id="1_vp2o1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q56ot"]
+albedo_texture = ExtResource("1_vp2o1")
+uv1_scale = Vector3(1.115, 1.115, 1.115)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rutl2"]
+material = SubResource("StandardMaterial3D_q56ot")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_58fmq"]
+
+[node name="Cube" type="MeshInstance3D" unique_id=1161954198]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)
+mesh = SubResource("BoxMesh_rutl2")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1268090954]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1517351605]
+shape = SubResource("BoxShape3D_58fmq")

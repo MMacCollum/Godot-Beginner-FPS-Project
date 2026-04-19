@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ckp5746rdn6pl"]
+
+[ext_resource type="Texture2D" uid="uid://b1bdiol11pvdi" path="res://resources/citrus_orchard_road_puresky_4k.hdr" id="1_8qmu5"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_nmucp"]
+panorama = ExtResource("1_8qmu5")
+energy_multiplier = 0.6
+
+[sub_resource type="Sky" id="Sky_e0pyi"]
+sky_material = SubResource("PanoramaSkyMaterial_nmucp")
+
+[sub_resource type="Environment" id="Environment_8bkh3"]
+background_mode = 2
+sky = SubResource("Sky_e0pyi")
+
+[node name="Node3D" type="WorldEnvironment" unique_id=2011135934]
+environment = SubResource("Environment_8bkh3")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=454522377]
+transform = Transform3D(4.305041, -0.30366644, -2.2885885, 0.50955725, 4.8481135, 0.31524035, 2.251711, -0.5165382, 4.3042088, -2.4910314, 0.930249, 4.8958006)
+light_energy = 6.495
+light_indirect_energy = 10.03
+light_volumetric_fog_energy = 3.218
+light_angular_distance = 77.52

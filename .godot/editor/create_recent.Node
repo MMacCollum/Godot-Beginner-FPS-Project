@@ -1,0 +1,13 @@
+Node3D
+Node
+StateChart
+CollisionShape3D
+StaticBody3D
+MeshInstance3D
+AnimationPlayer
+ReflectionProbe
+Camera3D
+CSGPolygon3D
+DirectionalLight3D
+WorldEnvironment
+CharacterBody3D

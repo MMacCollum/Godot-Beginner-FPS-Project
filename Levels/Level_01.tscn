@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://h0vwh78gkpau"]
+
+[ext_resource type="PackedScene" uid="uid://chm2g820sxlte" path="res://Levels/objects/ramp.tscn" id="1_lkd0j"]
+[ext_resource type="PackedScene" uid="uid://d0bo0lstwmqxx" path="res://Levels/objects/cube.tscn" id="2_yu5cb"]
+[ext_resource type="PackedScene" uid="uid://b6pgqxn3rkuin" path="res://Levels/objects/cylinder.tscn" id="3_6drxt"]
+[ext_resource type="PackedScene" uid="uid://ckp5746rdn6pl" path="res://WE_test.tscn" id="4_vn7jf"]
+[ext_resource type="PackedScene" uid="uid://cci3ioe5n6ucc" path="res://Levels/objects/floor.tscn" id="5_80d54"]
+[ext_resource type="PackedScene" uid="uid://v5w6x4j51bxu" path="res://controllers/player_controller.tscn" id="6_yu5cb"]
+
+[node name="Level01" type="Node3D" unique_id=133196973]
+
+[node name="Obstacles" type="Node3D" parent="." unique_id=327115033]
+
+[node name="Ramp" parent="Obstacles" unique_id=413583695 instance=ExtResource("1_lkd0j")]
+transform = Transform3D(9.0326523e-07, 3.439234e-14, 9, 1.8065305e-06, -8.999999, 0, 20.6643, 7.8680495e-07, -3.934025e-07, 0, 9.162416, -48.67226)
+
+[node name="Ramp2" parent="Obstacles" unique_id=1322430236 instance=ExtResource("1_lkd0j")]
+transform = Transform3D(-20.6643, 7.868049e-07, 0, -1.8065306e-06, -8.999999, 0, 0, 0, 9, 27.62445, 9.162416, 7.343643)
+
+[node name="Ramp3" parent="Obstacles" unique_id=1247891128 instance=ExtResource("1_lkd0j")]
+transform = Transform3D(9.032653e-07, 3.4392336e-14, 9, 1.8065306e-06, -8.999999, 0, 20.6643, 7.868049e-07, -3.934025e-07, -21.897915, 9.162416, 25.75394)
+
+[node name="Ramp4" parent="Obstacles" unique_id=123539368 instance=ExtResource("1_lkd0j")]
+transform = Transform3D(9.032653e-07, -3.4392336e-14, -9, -1.8065306e-06, -8.999999, 0, -20.6643, 7.868049e-07, -3.934025e-07, -30.949867, 9.162416, 25.75394)
+
+[node name="Cube" parent="Obstacles" unique_id=1161954198 instance=ExtResource("2_yu5cb")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 4.1536145, -12.362611)
+
+[node name="Cube2" parent="Obstacles" unique_id=1373914416 instance=ExtResource("2_yu5cb")]
+transform = Transform3D(8, 0, 0, 0, 5.4468527, 0, 0, 0, 8, 4.216964, 2.9270914, -16.972895)
+
+[node name="Cube3" parent="Obstacles" unique_id=1816051287 instance=ExtResource("2_yu5cb")]
+transform = Transform3D(8, 0, 0, 0, 5.4468527, 0, 0, 0, 8, -26.8489, 5.3817873, -28.924658)
+
+[node name="Cylinder" parent="Obstacles" unique_id=27996252 instance=ExtResource("3_6drxt")]
+transform = Transform3D(7.913044, 0, 0, 0, 4.5977306, 0, 0, 0, 7.913044, 27.56951, 4.772801, 34.598293)
+
+[node name="Cylinder2" parent="Obstacles" unique_id=66108996 instance=ExtResource("3_6drxt")]
+transform = Transform3D(7.913044, 0, 0, 0, 4.5977306, 0, 0, 0, 7.913044, 16.676115, 4.772801, 34.598293)
+
+[node name="Cylinder3" parent="Obstacles" unique_id=1910651575 instance=ExtResource("3_6drxt")]
+transform = Transform3D(7.913044, 0, 0, 0, 4.5977306, 0, 0, 0, 7.913044, 6.417734, 4.772801, 34.598293)
+
+[node name="Cylinder4" parent="Obstacles" unique_id=1168277496 instance=ExtResource("3_6drxt")]
+transform = Transform3D(7.913044, 0, 0, 0, 4.5977306, 0, 0, 0, 7.913044, 6.417734, 7.462047, 26.036026)
+
+[node name="Cylinder5" parent="Obstacles" unique_id=1827361164 instance=ExtResource("3_6drxt")]
+transform = Transform3D(7.913044, 0, 0, 0, 4.5977306, 0, 0, 0, 7.913044, 10.551076, 11.104195, 17.857204)
+
+[node name="Cylinder6" parent="Obstacles" unique_id=1147283436 instance=ExtResource("3_6drxt")]
+transform = Transform3D(-5.573841, 0, -5.6168103, 0, 4.5977306, 0, 5.6168103, 0, -5.573841, 19.8231, 4.772801, -17.845894)
+
+[node name="Cylinder7" parent="Obstacles" unique_id=1662293117 instance=ExtResource("3_6drxt")]
+transform = Transform3D(-5.573841, 0, -5.6168103, 0, 4.5977306, 0, 5.6168103, 0, -5.573841, 19.8231, 7.462047, -26.408161)
+
+[node name="Cylinder8" parent="Obstacles" unique_id=1656920086 instance=ExtResource("3_6drxt")]
+transform = Transform3D(-5.573841, 0, -5.6168103, 0, 4.5977306, 0, 5.6168103, 0, -5.573841, 23.95644, 11.104195, -34.586983)
+
+[node name="WorldEnviron" parent="." unique_id=2011135934 instance=ExtResource("4_vn7jf")]
+
+[node name="Floor" parent="." unique_id=397048013 instance=ExtResource("5_80d54")]
+
+[node name="player_controller" parent="." unique_id=27591689 instance=ExtResource("6_yu5cb")]
